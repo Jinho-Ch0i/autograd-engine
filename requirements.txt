@@ -1,0 +1,4 @@
+pytest
+numpy        # Week 3 (tensor engine)
+matplotlib   # optional plots
+torch        # optional: enables the PyTorch comparison tests
